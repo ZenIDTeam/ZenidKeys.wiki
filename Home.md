@@ -1,4 +1,4 @@
-# SDK Core Library Public key
+# SDK Core Library GPG Public key
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
