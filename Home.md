@@ -16,7 +16,7 @@ UuAcZDq/LfqGSKHK73e/v73vwvRzekjQ/HVtUXy8ygD+LM3FtRpuJG3bX/Bjn5ZQ
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-You can import it by saving the text above to a file, then running `gpg --import <file>`.
+You can import the public key by saving the text above to a file, then running `gpg --import <file>`.
 
 After that, you can check that checksum.sig is was signed by us by running `gpg --verify checksum.sig checksum`
 
