@@ -1,4 +1,12 @@
-# SDK Core Library GPG Public key
+# SDK Core Library cosign signature
+
+* Install cosign. You can find instructions at https://docs.sigstore.dev/cosign/installation
+* Set the COSIGN_EXPERIMENTAL environment variable to 1. For example on linux, `COSIGN_EXPERIMENTAL=1`.
+* Verify the signature by running ` cosign verify-blob checksums.txt --signature checksums.sig --certificate checksums.pem --certificate-github-workflow-repository ZenIDTeam/ZenID --certificate-github-workflow-name "Release SDKs" --certificate-github-workflow-ref rc`.
+* Since we're signing the checksum, you'll need to compare the contents of the file with the actual checksums of the files.
+We're using the SHA-256 hash. You can compute it on linux with `shasum -a 256 <file>` or on Windows in PowerShell with `(Get-FileHash <file> -Algorithm SHA256).Hash`
+
+# Verifying the SDK Core Library GPG signature
 ```
 -----BEGIN PGP PUBLIC KEY BLOCK-----
 
@@ -16,9 +24,11 @@ UuAcZDq/LfqGSKHK73e/v73vwvRzekjQ/HVtUXy8ygD+LM3FtRpuJG3bX/Bjn5ZQ
 -----END PGP PUBLIC KEY BLOCK-----
 ```
 
-You can import the public key by saving the text above to a file, then running `gpg --import <file>`.
+import the public key by saving the text above to a file, then running `gpg --import <file>`.
 
-After that, you can check that checksum.sig is was signed by us by running `gpg --verify checksum.sig checksum`
+
+Check that checksum.sig is was signed by us by running `gpg --verify checksum.sig checksum`
+
 
 Since we're signing the checksum, you'll need to compare the contents of the file with the actual checksums of the files.
-We're using the SHA-256 hash. You can compute it on linux with `shasum -a <file>` or on Windows in PowerShell with `(Get-FileHash <file> -Algorithm SHA256).Hash`
+We're using the SHA-256 hash. You can compute it on linux with `shasum -a 256 <file>` or on Windows in PowerShell with `(Get-FileHash <file> -Algorithm SHA256).Hash`
