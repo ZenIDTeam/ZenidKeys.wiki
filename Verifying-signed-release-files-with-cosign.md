@@ -1,5 +1,5 @@
 * Download **all the .zip** files of a ZenID or SDK version into **one folder** from [downloads page](https://downloads.zenid.cz/) (no other files in that folder are expected) 
-* Download [verify_signature.ps1](https://raw.githubusercontent.com/ZenIDTeam/ZenidKeys/main/verify_signature.ps1).
+* Open [verify_signature.ps1](https://raw.githubusercontent.com/ZenIDTeam/ZenidKeys/main/verify_signature.ps1) and save it with the .ps1 extension.
 * Open Powershell and run `<path_to_the_unzipped_script>\verify_signature.ps1 -sf <path_to_the_downloaded_zip_files> [-cf <path_to_cosign>]`
 * If you don't supply path to folder where cosign.exe can persist Cosign will be downloaded to a temp folder and will be deleted after the script completes.
 
