@@ -1,1 +1,1 @@
-# [Verifying signed release files with cosign](https://github.com/ZenIDTeam/ZenID/wiki/Verifying-signed-release-files-with-cosign)
+# [Verifying signed release files with cosign](https://github.com/ZenIDTeam/ZenidKeys/wiki/Verifying-signed-release-files-with-cosign)
