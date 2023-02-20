@@ -20,7 +20,7 @@ If you don't provide a path to the folder where cosign.exe can be found, Cosign 
 
 <img width="860" alt="image" src="https://user-images.githubusercontent.com/55926809/219686636-30648cb5-5ba9-418f-8a0f-6e9a868c3e16.png">
 
-If you encounter an error stating "\verify_signature.ps1 cannot be loaded because running scripts is disabled on this system," you will need to change the execution policy to either RemoteSigned or Unrestricted. Here's how to do it:
+If you encounter an error stating "verify_signature.ps1 cannot be loaded because running scripts is disabled on this system," you will need to change the execution policy to either RemoteSigned or Unrestricted. Here's how to do it:
 
 1. Open PowerShell as an administrator.
 2. Use the following command to change the execution policy to RemoteSigned: Set-ExecutionPolicy RemoteSigned
