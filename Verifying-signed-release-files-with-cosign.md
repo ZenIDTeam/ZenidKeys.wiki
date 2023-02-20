@@ -31,6 +31,6 @@ If you want to change the execution policy back to the default policy after runn
 <img width="808" alt="image" src="https://user-images.githubusercontent.com/55926809/219651182-0820cdc4-aa26-42fb-a4cc-72554f01f89b.png">
 
 
-* Run the script in powershell...
+* Run the script in PowerShell.
 
 <img width="860" alt="image" src="https://user-images.githubusercontent.com/55926809/219686636-30648cb5-5ba9-418f-8a0f-6e9a868c3e16.png">
