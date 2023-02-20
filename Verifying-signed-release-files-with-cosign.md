@@ -1,6 +1,6 @@
 # Verifying Releases
 
-Zenid uses [sigstore cosign](https://docs.sigstore.dev/cosign/overview/)to sign releases. 
+Zenid uses [sigstore cosign](https://docs.sigstore.dev/cosign/overview/) to sign releases. 
 
 To verify the release of a ZenID version, follow these steps:
 1. Download all the .zip files related to the version and put them in one folder. You can find these files on the [downloads page](https://downloads.zenid.cz/).
