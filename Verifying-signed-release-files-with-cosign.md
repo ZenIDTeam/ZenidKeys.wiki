@@ -12,7 +12,7 @@ To verify the release of a ZenID version, follow these steps:
 <img width="808" alt="image" src="https://user-images.githubusercontent.com/55926809/219651182-0820cdc4-aa26-42fb-a4cc-72554f01f89b.png">
 
 
-3. Open PowerShell and run the script by entering the command <path_to_the_unzipped_script>\verify_signature.ps1 -sf <path_to_the_downloaded_zip_files> [-cf <path_to_cosign>].
+3. Open PowerShell and run the script by entering the command `<path_to_the_unzipped_script>\verify_signature.ps1 -sf <path_to_the_downloaded_zip_files> [-cf <path_to_cosign>]`.
 
 
 If you don't provide a path to the folder where cosign.exe can be found, Cosign will be downloaded to a temp folder and deleted after the script completes.
@@ -23,7 +23,7 @@ If you don't provide a path to the folder where cosign.exe can be found, Cosign 
 If you encounter an error stating "verify_signature.ps1 cannot be loaded because running scripts is disabled on this system," you will need to change the execution policy to either RemoteSigned or Unrestricted. Here's how to do it:
 
 1. Open PowerShell as an administrator.
-2. Use the following command to change the execution policy to RemoteSigned: Set-ExecutionPolicy RemoteSigned
+2. Use the following command to change the execution policy to RemoteSigned: `Set-ExecutionPolicy RemoteSigned`
 
-If you want to change the execution policy back to the default policy after running the script, you can use the following command: Set-ExecutionPolicy Restricted
+If you want to change the execution policy back to the default policy after running the script, you can use the following command: `Set-ExecutionPolicy Restricted`
 
